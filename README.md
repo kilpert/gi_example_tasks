@@ -7,6 +7,22 @@ Illumina run folder layout, FastQC) to produce files like their real counterpart
 concept for the software stack: calling them from an automation must give the same results as calling
 them manually in a terminal.
 
+## Quickstart
+
+Requires conda (e.g. [Miniforge](https://github.com/conda-forge/miniforge)); the first run downloads the
+per-rule conda envs (Python, FastQC) and takes a few minutes.
+
+```bash
+git clone https://github.com/kilpert/gi_example_jobs.git
+cd gi_example_jobs
+conda env create -n gi_example_jobs -f fastq_qc/environment.yaml
+conda activate gi_example_jobs
+tests/e2e.sh
+```
+
+`tests/e2e.sh` simulates the example runs run012 and run013, writes their QC run configs, runs QC and compares
+the results with the references in `tests/expected/`. Each run ends with `PASS: run <run> matches the reference`.
+
 ## Layout
 
 ```
