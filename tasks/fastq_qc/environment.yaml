@@ -1,7 +1,7 @@
 ## Driver environment for this workflow (snakemake itself).
-## Create once:  conda env create -n gi_example_jobs -f environment.yaml
+## Create once:  conda env create -n gi_example_tasks -f environment.yaml
 ## run.sh checks that the active snakemake matches the pinned version below.
-name: gi_example_jobs
+name: gi_example_tasks
 channels:
   - conda-forge
   - bioconda

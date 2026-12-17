@@ -1,4 +1,4 @@
-# gi_example_jobs
+# gi_example_tasks
 
 Reference example jobs for testing automated bioinformatics setups (e.g. Windmill, AI-invoked jobs).
 
@@ -13,10 +13,10 @@ Requires conda (e.g. [Miniforge](https://github.com/conda-forge/miniforge)); the
 per-rule conda envs (Python, FastQC) and takes a few minutes.
 
 ```bash
-git clone https://github.com/kilpert/gi_example_jobs.git
-cd gi_example_jobs
-conda env create -n gi_example_jobs -f tasks/fastq_qc/environment.yaml
-conda activate gi_example_jobs
+git clone https://github.com/kilpert/gi_example_tasks.git
+cd gi_example_tasks
+conda env create -n gi_example_tasks -f tasks/fastq_qc/environment.yaml
+conda activate gi_example_tasks
 tests/e2e.sh
 ```
 
@@ -26,7 +26,7 @@ the results with the references in `tests/expected/`. Each run ends with `PASS: 
 ## Layout
 
 ```
-gi_example_jobs/
+gi_example_tasks/
     device_output/            # the "sequencer share": simulated run folders (gitignored)
     tasks/
         sim_illumina_run/     # workflow 1: simulate an Illumina sequencing run   (run by you)
@@ -40,8 +40,8 @@ Only `tasks/fastq_qc/` and `device_output/` should be visible to the automation.
 ## Setup
 
 ```bash
-conda env create -n gi_example_jobs -f tasks/fastq_qc/environment.yaml    # snakemake 9.10.1
-conda activate gi_example_jobs
+conda env create -n gi_example_tasks -f tasks/fastq_qc/environment.yaml    # snakemake 9.10.1
+conda activate gi_example_tasks
 ```
 
 Both workflows ship the same pinned `environment.yaml`; `run.sh` fails if the active snakemake version differs
