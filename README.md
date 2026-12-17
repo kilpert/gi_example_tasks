@@ -96,3 +96,7 @@ tests/standalone.sh run012    # copy fastq_qc/ alone to a temp dir, run QC there
 read counts, sample lists, FastQC module status and Basic Statistics, and `qc_summary.json` (without the absolute
 path). Runs without a reference are skipped (`--strict` makes that a failure), so the same check can follow any run.
 `--update` rewrites a reference from the current results.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
