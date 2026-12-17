@@ -1,0 +1,10 @@
+## Driver environment for this workflow (snakemake itself).
+## Create once:  conda env create -n gi_example_jobs -f environment.yaml
+## run.sh checks that the active snakemake matches the pinned version below.
+name: gi_example_jobs
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python =3.12
+  - snakemake =9.10.1

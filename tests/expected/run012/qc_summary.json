@@ -1,0 +1,25 @@
+{
+  "blacklist": [
+    "sample-002"
+  ],
+  "fastqc_version": "0.11.9",
+  "n_samples": 3,
+  "read_pairs": {
+    "sample-001": 60000,
+    "sample-002": 20000,
+    "sample-003-WGS": 75000
+  },
+  "run": "run012",
+  "run_folder": "20261214_AB01234_0123_C50DE9FGT5",
+  "samples": [
+    "sample-001",
+    "sample-002",
+    "sample-003-WGS"
+  ],
+  "threshold": 50000,
+  "undetermined_pairs": 3100,
+  "whitelist": [
+    "sample-001",
+    "sample-003-WGS"
+  ]
+}

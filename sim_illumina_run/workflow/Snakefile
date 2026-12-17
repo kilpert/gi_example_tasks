@@ -1,0 +1,65 @@
+## Simulate one Illumina sequencing run (NovaSeq X style run folder).
+##
+## Output (example):
+##   <output_root>/20261214_AB01234_0123_C50DE9FGT5/
+##       SampleSheet.csv
+##       CopyComplete.txt                                   <- written last
+##       Analysis/1/Data/BCLConvert/fastq/
+##           sample-001_S1_L001_R1_001.fastq.gz, ..._R2_001.fastq.gz, ...
+##           Undetermined_S0_L001_R1_001.fastq.gz, ..._R2_001.fastq.gz
+##
+## These are NOT real data: random reads, generated with the same mechanisms as a real run folder.
+
+import json
+import os
+
+
+## 1st level of config variable definition: config.yaml ################################################################
+configfile: "config/config.yaml"
+
+
+## 2nd level of config variable definition: run yaml via --configfile (overwrites previous definitions) #################
+## 3rd level: --config key=value on the command line (overwrites previous definitions)
+
+
+SCRIPTS = os.path.join(workflow.basedir, "scripts")
+
+include: "rules/plan.smk"
+
+
+if verbose:
+    print("{:#^60}".format(" Config "))
+    print(json.dumps(config, sort_keys=True, indent=4))
+    print("{:#^60}".format(" Run "))
+    print("run_name:", run_name)
+    print("run_dir: ", run_dir)
+    print("{:#^60}".format(" Samples "))
+    for s in fastq_samples:
+        print("S{:<3} {:<20} reads: {:>8}  index: {}+{}".format(s["snum"], s["name"], s["reads"], s["index"], s["index2"]))
+
+
+## constraints #########################################################################################################
+
+wildcard_constraints:
+    sample="|".join(re.escape(name) for name in by_name),
+    snum=r"\d+",
+
+
+## include #############################################################################################################
+
+include: "rules/sequencer.smk"
+
+
+## rule all ############################################################################################################
+
+rule all:
+    input:
+        os.path.join(run_dir, "CopyComplete.txt")
+    default_target: True
+
+
+onsuccess:
+    print("{:#^60}".format(" Run complete "))
+    print("A QC run config for this run would be:")
+    print("    run: {}".format(run_name))
+    print("    device_output_dir: {}".format(run_dir))

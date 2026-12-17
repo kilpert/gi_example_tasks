@@ -1,0 +1,16 @@
+## Default example run 012: 3 samples, 1 below the QC threshold (50000 read pairs)
+
+run_name: run012             # RunName in SampleSheet.csv (chosen by the lab)
+
+## run folder: <run_date>_<instrument>_<run_number:04d>_<flowcell> -> 20261214_AB01234_0123_C50DE9FGT5
+run_date: "20261214"
+instrument: AB01234
+run_number: 123
+flowcell: C50DE9FGT5
+
+seed: 12                     # controls sequences, qualities, indexes
+
+samples:
+  - {name: sample-001,     reads: 60000}
+  - {name: sample-002,     reads: 20000}   # < threshold -> blacklist
+  - {name: sample-003-WGS, reads: 75000}

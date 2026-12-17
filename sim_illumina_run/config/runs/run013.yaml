@@ -1,0 +1,25 @@
+## Default example run 013: 7 samples, 2 below the QC threshold (50000 read pairs)
+
+run_name: run013             # RunName in SampleSheet.csv (chosen by the lab)
+
+## run folder: <run_date>_<instrument>_<run_number:04d>_<flowcell> -> 20261216_AB01234_0124_C51AB3XYT5
+run_date: "20261216"
+instrument: AB01234
+run_number: 124
+flowcell: C51AB3XYT5
+
+seed: 13                     # controls sequences, qualities, indexes
+
+samples:
+  - {name: sample-001,     reads: 55000}
+  - {name: sample-002,     reads: 12000}   # < threshold -> blacklist
+  - {name: sample-003,     reads: 80000}
+  - {name: sample-004,     reads: 50000}   # == threshold -> whitelist (edge case)
+  - {name: sample-005,     reads: 49999}   # < threshold -> blacklist (edge case)
+  - {name: sample-006-RNA, reads: 65000}
+  - {name: sample-007,     reads: 90000}
+
+## Example of the generated mode (instead of a samples list):
+## n_samples: 7
+## reads_min: 10000
+## reads_max: 100000

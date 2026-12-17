@@ -1,0 +1,16 @@
+be41f68572e9db00acc9e5a4ef92262d  Undetermined_S0_L001_R1_001.fastq.gz
+22d4e487d7c77c2c1d8195944e88a136  Undetermined_S0_L001_R2_001.fastq.gz
+d0c7680c2a027b5a7f30981212d288d9  sample-001_S1_L001_R1_001.fastq.gz
+c6e5321be4c2465353e19861f81b7929  sample-001_S1_L001_R2_001.fastq.gz
+7309d901adf96b0f9235fe82fb7423c7  sample-002_S2_L001_R1_001.fastq.gz
+0af5a9f69f5a636d528cb52ca02ca198  sample-002_S2_L001_R2_001.fastq.gz
+3dedd0433c589fac8e54886e54c178d8  sample-003_S3_L001_R1_001.fastq.gz
+253e3cff50a9756f2258a3cf26db7aeb  sample-003_S3_L001_R2_001.fastq.gz
+4dff1aab9942bb109861732bd89f5029  sample-004_S4_L001_R1_001.fastq.gz
+b788dfeeffce632af9b27c1ca28e77b1  sample-004_S4_L001_R2_001.fastq.gz
+98ab7c598dcc38bbaf478fa682258679  sample-005_S5_L001_R1_001.fastq.gz
+9f83d2ebe69b4dd018d2b05ecbec18ac  sample-005_S5_L001_R2_001.fastq.gz
+d758ba3e276ac17292128af21b5f7637  sample-006-RNA_S6_L001_R1_001.fastq.gz
+1da7509b86a7a47585d17baf18d6a0f0  sample-006-RNA_S6_L001_R2_001.fastq.gz
+100f7c85ade6fc51ae10ee7bdc9bb802  sample-007_S7_L001_R1_001.fastq.gz
+b09555351b4ea88ab0b41cb9f638fda2  sample-007_S7_L001_R2_001.fastq.gz

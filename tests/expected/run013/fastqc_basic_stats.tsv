@@ -1,0 +1,129 @@
+fastq	measure	value
+Undetermined_S0_L001_R1_001	FastQC version	0.11.9
+Undetermined_S0_L001_R1_001	Filename	Undetermined_S0_L001_R1_001.fastq.gz
+Undetermined_S0_L001_R1_001	File type	Conventional base calls
+Undetermined_S0_L001_R1_001	Encoding	Sanger / Illumina 1.9
+Undetermined_S0_L001_R1_001	Total Sequences	8040
+Undetermined_S0_L001_R1_001	Sequences flagged as poor quality	0
+Undetermined_S0_L001_R1_001	Sequence length	50
+Undetermined_S0_L001_R1_001	%GC	50
+Undetermined_S0_L001_R2_001	FastQC version	0.11.9
+Undetermined_S0_L001_R2_001	Filename	Undetermined_S0_L001_R2_001.fastq.gz
+Undetermined_S0_L001_R2_001	File type	Conventional base calls
+Undetermined_S0_L001_R2_001	Encoding	Sanger / Illumina 1.9
+Undetermined_S0_L001_R2_001	Total Sequences	8040
+Undetermined_S0_L001_R2_001	Sequences flagged as poor quality	0
+Undetermined_S0_L001_R2_001	Sequence length	50
+Undetermined_S0_L001_R2_001	%GC	49
+sample-001_S1_L001_R1_001	FastQC version	0.11.9
+sample-001_S1_L001_R1_001	Filename	sample-001_S1_L001_R1_001.fastq.gz
+sample-001_S1_L001_R1_001	File type	Conventional base calls
+sample-001_S1_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-001_S1_L001_R1_001	Total Sequences	55000
+sample-001_S1_L001_R1_001	Sequences flagged as poor quality	0
+sample-001_S1_L001_R1_001	Sequence length	50
+sample-001_S1_L001_R1_001	%GC	50
+sample-001_S1_L001_R2_001	FastQC version	0.11.9
+sample-001_S1_L001_R2_001	Filename	sample-001_S1_L001_R2_001.fastq.gz
+sample-001_S1_L001_R2_001	File type	Conventional base calls
+sample-001_S1_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-001_S1_L001_R2_001	Total Sequences	55000
+sample-001_S1_L001_R2_001	Sequences flagged as poor quality	0
+sample-001_S1_L001_R2_001	Sequence length	50
+sample-001_S1_L001_R2_001	%GC	50
+sample-002_S2_L001_R1_001	FastQC version	0.11.9
+sample-002_S2_L001_R1_001	Filename	sample-002_S2_L001_R1_001.fastq.gz
+sample-002_S2_L001_R1_001	File type	Conventional base calls
+sample-002_S2_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-002_S2_L001_R1_001	Total Sequences	12000
+sample-002_S2_L001_R1_001	Sequences flagged as poor quality	0
+sample-002_S2_L001_R1_001	Sequence length	50
+sample-002_S2_L001_R1_001	%GC	49
+sample-002_S2_L001_R2_001	FastQC version	0.11.9
+sample-002_S2_L001_R2_001	Filename	sample-002_S2_L001_R2_001.fastq.gz
+sample-002_S2_L001_R2_001	File type	Conventional base calls
+sample-002_S2_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-002_S2_L001_R2_001	Total Sequences	12000
+sample-002_S2_L001_R2_001	Sequences flagged as poor quality	0
+sample-002_S2_L001_R2_001	Sequence length	50
+sample-002_S2_L001_R2_001	%GC	50
+sample-003_S3_L001_R1_001	FastQC version	0.11.9
+sample-003_S3_L001_R1_001	Filename	sample-003_S3_L001_R1_001.fastq.gz
+sample-003_S3_L001_R1_001	File type	Conventional base calls
+sample-003_S3_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-003_S3_L001_R1_001	Total Sequences	80000
+sample-003_S3_L001_R1_001	Sequences flagged as poor quality	0
+sample-003_S3_L001_R1_001	Sequence length	50
+sample-003_S3_L001_R1_001	%GC	49
+sample-003_S3_L001_R2_001	FastQC version	0.11.9
+sample-003_S3_L001_R2_001	Filename	sample-003_S3_L001_R2_001.fastq.gz
+sample-003_S3_L001_R2_001	File type	Conventional base calls
+sample-003_S3_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-003_S3_L001_R2_001	Total Sequences	80000
+sample-003_S3_L001_R2_001	Sequences flagged as poor quality	0
+sample-003_S3_L001_R2_001	Sequence length	50
+sample-003_S3_L001_R2_001	%GC	49
+sample-004_S4_L001_R1_001	FastQC version	0.11.9
+sample-004_S4_L001_R1_001	Filename	sample-004_S4_L001_R1_001.fastq.gz
+sample-004_S4_L001_R1_001	File type	Conventional base calls
+sample-004_S4_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-004_S4_L001_R1_001	Total Sequences	50000
+sample-004_S4_L001_R1_001	Sequences flagged as poor quality	0
+sample-004_S4_L001_R1_001	Sequence length	50
+sample-004_S4_L001_R1_001	%GC	49
+sample-004_S4_L001_R2_001	FastQC version	0.11.9
+sample-004_S4_L001_R2_001	Filename	sample-004_S4_L001_R2_001.fastq.gz
+sample-004_S4_L001_R2_001	File type	Conventional base calls
+sample-004_S4_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-004_S4_L001_R2_001	Total Sequences	50000
+sample-004_S4_L001_R2_001	Sequences flagged as poor quality	0
+sample-004_S4_L001_R2_001	Sequence length	50
+sample-004_S4_L001_R2_001	%GC	49
+sample-005_S5_L001_R1_001	FastQC version	0.11.9
+sample-005_S5_L001_R1_001	Filename	sample-005_S5_L001_R1_001.fastq.gz
+sample-005_S5_L001_R1_001	File type	Conventional base calls
+sample-005_S5_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-005_S5_L001_R1_001	Total Sequences	49999
+sample-005_S5_L001_R1_001	Sequences flagged as poor quality	0
+sample-005_S5_L001_R1_001	Sequence length	50
+sample-005_S5_L001_R1_001	%GC	49
+sample-005_S5_L001_R2_001	FastQC version	0.11.9
+sample-005_S5_L001_R2_001	Filename	sample-005_S5_L001_R2_001.fastq.gz
+sample-005_S5_L001_R2_001	File type	Conventional base calls
+sample-005_S5_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-005_S5_L001_R2_001	Total Sequences	49999
+sample-005_S5_L001_R2_001	Sequences flagged as poor quality	0
+sample-005_S5_L001_R2_001	Sequence length	50
+sample-005_S5_L001_R2_001	%GC	50
+sample-006-RNA_S6_L001_R1_001	FastQC version	0.11.9
+sample-006-RNA_S6_L001_R1_001	Filename	sample-006-RNA_S6_L001_R1_001.fastq.gz
+sample-006-RNA_S6_L001_R1_001	File type	Conventional base calls
+sample-006-RNA_S6_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-006-RNA_S6_L001_R1_001	Total Sequences	65000
+sample-006-RNA_S6_L001_R1_001	Sequences flagged as poor quality	0
+sample-006-RNA_S6_L001_R1_001	Sequence length	50
+sample-006-RNA_S6_L001_R1_001	%GC	50
+sample-006-RNA_S6_L001_R2_001	FastQC version	0.11.9
+sample-006-RNA_S6_L001_R2_001	Filename	sample-006-RNA_S6_L001_R2_001.fastq.gz
+sample-006-RNA_S6_L001_R2_001	File type	Conventional base calls
+sample-006-RNA_S6_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-006-RNA_S6_L001_R2_001	Total Sequences	65000
+sample-006-RNA_S6_L001_R2_001	Sequences flagged as poor quality	0
+sample-006-RNA_S6_L001_R2_001	Sequence length	50
+sample-006-RNA_S6_L001_R2_001	%GC	50
+sample-007_S7_L001_R1_001	FastQC version	0.11.9
+sample-007_S7_L001_R1_001	Filename	sample-007_S7_L001_R1_001.fastq.gz
+sample-007_S7_L001_R1_001	File type	Conventional base calls
+sample-007_S7_L001_R1_001	Encoding	Sanger / Illumina 1.9
+sample-007_S7_L001_R1_001	Total Sequences	90000
+sample-007_S7_L001_R1_001	Sequences flagged as poor quality	0
+sample-007_S7_L001_R1_001	Sequence length	50
+sample-007_S7_L001_R1_001	%GC	49
+sample-007_S7_L001_R2_001	FastQC version	0.11.9
+sample-007_S7_L001_R2_001	Filename	sample-007_S7_L001_R2_001.fastq.gz
+sample-007_S7_L001_R2_001	File type	Conventional base calls
+sample-007_S7_L001_R2_001	Encoding	Sanger / Illumina 1.9
+sample-007_S7_L001_R2_001	Total Sequences	90000
+sample-007_S7_L001_R2_001	Sequences flagged as poor quality	0
+sample-007_S7_L001_R2_001	Sequence length	50
+sample-007_S7_L001_R2_001	%GC	49

@@ -1,0 +1,89 @@
+fastq	module	status
+Undetermined_S0_L001_R1_001	Basic Statistics	PASS
+Undetermined_S0_L001_R1_001	Per base sequence quality	PASS
+Undetermined_S0_L001_R1_001	Per tile sequence quality	PASS
+Undetermined_S0_L001_R1_001	Per sequence quality scores	PASS
+Undetermined_S0_L001_R1_001	Per base sequence content	PASS
+Undetermined_S0_L001_R1_001	Per sequence GC content	PASS
+Undetermined_S0_L001_R1_001	Per base N content	PASS
+Undetermined_S0_L001_R1_001	Sequence Length Distribution	PASS
+Undetermined_S0_L001_R1_001	Sequence Duplication Levels	PASS
+Undetermined_S0_L001_R1_001	Overrepresented sequences	PASS
+Undetermined_S0_L001_R1_001	Adapter Content	PASS
+Undetermined_S0_L001_R2_001	Basic Statistics	PASS
+Undetermined_S0_L001_R2_001	Per base sequence quality	PASS
+Undetermined_S0_L001_R2_001	Per tile sequence quality	PASS
+Undetermined_S0_L001_R2_001	Per sequence quality scores	PASS
+Undetermined_S0_L001_R2_001	Per base sequence content	PASS
+Undetermined_S0_L001_R2_001	Per sequence GC content	PASS
+Undetermined_S0_L001_R2_001	Per base N content	PASS
+Undetermined_S0_L001_R2_001	Sequence Length Distribution	PASS
+Undetermined_S0_L001_R2_001	Sequence Duplication Levels	PASS
+Undetermined_S0_L001_R2_001	Overrepresented sequences	PASS
+Undetermined_S0_L001_R2_001	Adapter Content	PASS
+sample-001_S1_L001_R1_001	Basic Statistics	PASS
+sample-001_S1_L001_R1_001	Per base sequence quality	PASS
+sample-001_S1_L001_R1_001	Per tile sequence quality	PASS
+sample-001_S1_L001_R1_001	Per sequence quality scores	PASS
+sample-001_S1_L001_R1_001	Per base sequence content	PASS
+sample-001_S1_L001_R1_001	Per sequence GC content	PASS
+sample-001_S1_L001_R1_001	Per base N content	PASS
+sample-001_S1_L001_R1_001	Sequence Length Distribution	PASS
+sample-001_S1_L001_R1_001	Sequence Duplication Levels	PASS
+sample-001_S1_L001_R1_001	Overrepresented sequences	PASS
+sample-001_S1_L001_R1_001	Adapter Content	PASS
+sample-001_S1_L001_R2_001	Basic Statistics	PASS
+sample-001_S1_L001_R2_001	Per base sequence quality	PASS
+sample-001_S1_L001_R2_001	Per tile sequence quality	PASS
+sample-001_S1_L001_R2_001	Per sequence quality scores	PASS
+sample-001_S1_L001_R2_001	Per base sequence content	PASS
+sample-001_S1_L001_R2_001	Per sequence GC content	PASS
+sample-001_S1_L001_R2_001	Per base N content	PASS
+sample-001_S1_L001_R2_001	Sequence Length Distribution	PASS
+sample-001_S1_L001_R2_001	Sequence Duplication Levels	PASS
+sample-001_S1_L001_R2_001	Overrepresented sequences	PASS
+sample-001_S1_L001_R2_001	Adapter Content	PASS
+sample-002_S2_L001_R1_001	Basic Statistics	PASS
+sample-002_S2_L001_R1_001	Per base sequence quality	PASS
+sample-002_S2_L001_R1_001	Per tile sequence quality	PASS
+sample-002_S2_L001_R1_001	Per sequence quality scores	PASS
+sample-002_S2_L001_R1_001	Per base sequence content	PASS
+sample-002_S2_L001_R1_001	Per sequence GC content	PASS
+sample-002_S2_L001_R1_001	Per base N content	PASS
+sample-002_S2_L001_R1_001	Sequence Length Distribution	PASS
+sample-002_S2_L001_R1_001	Sequence Duplication Levels	PASS
+sample-002_S2_L001_R1_001	Overrepresented sequences	PASS
+sample-002_S2_L001_R1_001	Adapter Content	PASS
+sample-002_S2_L001_R2_001	Basic Statistics	PASS
+sample-002_S2_L001_R2_001	Per base sequence quality	PASS
+sample-002_S2_L001_R2_001	Per tile sequence quality	PASS
+sample-002_S2_L001_R2_001	Per sequence quality scores	PASS
+sample-002_S2_L001_R2_001	Per base sequence content	PASS
+sample-002_S2_L001_R2_001	Per sequence GC content	PASS
+sample-002_S2_L001_R2_001	Per base N content	PASS
+sample-002_S2_L001_R2_001	Sequence Length Distribution	PASS
+sample-002_S2_L001_R2_001	Sequence Duplication Levels	PASS
+sample-002_S2_L001_R2_001	Overrepresented sequences	PASS
+sample-002_S2_L001_R2_001	Adapter Content	PASS
+sample-003-WGS_S3_L001_R1_001	Basic Statistics	PASS
+sample-003-WGS_S3_L001_R1_001	Per base sequence quality	PASS
+sample-003-WGS_S3_L001_R1_001	Per tile sequence quality	PASS
+sample-003-WGS_S3_L001_R1_001	Per sequence quality scores	PASS
+sample-003-WGS_S3_L001_R1_001	Per base sequence content	PASS
+sample-003-WGS_S3_L001_R1_001	Per sequence GC content	PASS
+sample-003-WGS_S3_L001_R1_001	Per base N content	PASS
+sample-003-WGS_S3_L001_R1_001	Sequence Length Distribution	PASS
+sample-003-WGS_S3_L001_R1_001	Sequence Duplication Levels	PASS
+sample-003-WGS_S3_L001_R1_001	Overrepresented sequences	PASS
+sample-003-WGS_S3_L001_R1_001	Adapter Content	PASS
+sample-003-WGS_S3_L001_R2_001	Basic Statistics	PASS
+sample-003-WGS_S3_L001_R2_001	Per base sequence quality	PASS
+sample-003-WGS_S3_L001_R2_001	Per tile sequence quality	PASS
+sample-003-WGS_S3_L001_R2_001	Per sequence quality scores	PASS
+sample-003-WGS_S3_L001_R2_001	Per base sequence content	PASS
+sample-003-WGS_S3_L001_R2_001	Per sequence GC content	PASS
+sample-003-WGS_S3_L001_R2_001	Per base N content	PASS
+sample-003-WGS_S3_L001_R2_001	Sequence Length Distribution	PASS
+sample-003-WGS_S3_L001_R2_001	Sequence Duplication Levels	PASS
+sample-003-WGS_S3_L001_R2_001	Overrepresented sequences	PASS
+sample-003-WGS_S3_L001_R2_001	Adapter Content	PASS

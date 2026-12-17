@@ -1,0 +1,66 @@
+## Quality control of the fastq files of one Illumina sequencing run.
+##
+## Input:  a finished run folder (device_output_dir) with CopyComplete.txt, SampleSheet.csv and
+##         Analysis/1/Data/BCLConvert/fastq/<Sample_ID>_S<n>_L001_R{1,2}_001.fastq.gz
+## Config: config/config.yaml (lab-wide) + config/runs/<run>.yaml (run, device_output_dir)
+## Output: results/<run>/
+##           read_counts/read_counts.tsv     read pairs per sample (incl. Undetermined)
+##           sample_lists/whitelist.txt      samples with read pairs >= threshold
+##           sample_lists/blacklist.txt      samples with read pairs <  threshold
+##           fastqc/                         FastQC reports + summary tables
+##           qc_summary.json                 machine-readable result (written last)
+##
+## The run folder is only read, never written.
+
+import json
+import os
+
+
+## 1st level of config variable definition: config.yaml ################################################################
+configfile: "config/config.yaml"
+
+
+## 2nd level of config variable definition: run yaml via --configfile (overwrites previous definitions) #################
+## 3rd level: --config key=value on the command line (overwrites previous definitions)
+
+
+SCRIPTS = os.path.join(workflow.basedir, "scripts")
+
+include: "rules/run_folder.smk"
+
+
+if verbose:
+    print("{:#^60}".format(" Config "))
+    print(json.dumps(config, sort_keys=True, indent=4))
+    print("{:#^60}".format(" Run "))
+    print("run:              ", run)
+    print("device_output_dir:", device_output_dir)
+    print("results:          ", results)
+    print("{:#^60}".format(" Samples "))
+    print(fastq_samples, len(fastq_samples))
+
+
+## constraints #########################################################################################################
+
+wildcard_constraints:
+    sample="|".join(re.escape(sample) for sample in fastq_samples),
+    fastq="|".join(re.escape(name) for name in fastq_basenames),
+
+
+## include #############################################################################################################
+
+include: "rules/read_counts.smk"
+include: "rules/fastqc.smk"
+include: "rules/sample_lists.smk"
+
+
+## rule all ############################################################################################################
+
+rule all:
+    input:
+        results + "/read_counts/read_counts.tsv",
+        results + "/sample_lists/whitelist.txt",
+        results + "/sample_lists/blacklist.txt",
+        results + "/fastqc/fastqc_summary.tsv",
+        results + "/qc_summary.json",
+    default_target: True

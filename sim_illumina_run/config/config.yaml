@@ -1,0 +1,27 @@
+########################################################################################################################
+## Simulated Illumina sequencing run: defaults (level 1)
+## Per-run settings go to config/runs/<run_name>.yaml (level 2, overrides these).
+########################################################################################################################
+
+## Where the "sequencer" writes its run folders (relative to this workflow directory, or absolute).
+## Override per call: run.sh config/runs/run012.yaml --config output_root=/mnt/fake_sequencer
+output_root: ../device_output
+
+## Read layout
+read_length: 50              # -> Read1Cycles/Read2Cycles and OverrideCycles in SampleSheet.csv
+index_length: 10             # i7 and i5 index length
+
+## Generated sample mode (used if a run yaml gives n_samples instead of a samples list)
+sample_prefix: sample        # -> sample-001, sample-002, ...
+reads_min: 10000             # read pairs per sample: random in [reads_min, reads_max]
+reads_max: 100000
+
+## Undetermined reads (not assigned to any sample): fraction of all sample read pairs
+undetermined_fraction: 0.02
+
+
+########################################################################################################################
+## general configuration
+########################################################################################################################
+
+verbose: True

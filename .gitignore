@@ -1,0 +1,13 @@
+## simulated sequencer output (the "sequencer share")
+/device_output/
+
+## workflow state, logs and results
+.snakemake/
+/sim_illumina_run/logs/
+/fastq_qc/results/
+
+## QC run configs are written by you or the automation, not shipped
+/fastq_qc/config/runs/*
+!/fastq_qc/config/runs/.gitkeep
+
+__pycache__/

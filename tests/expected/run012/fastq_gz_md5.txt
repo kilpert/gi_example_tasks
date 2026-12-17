@@ -1,0 +1,8 @@
+96f05d42066923aec0950d1592dc0f63  Undetermined_S0_L001_R1_001.fastq.gz
+d7cb6584d7122cad01eaa7bbc67e731f  Undetermined_S0_L001_R2_001.fastq.gz
+c7b1685be015e1e7b5b16c2d1019ec47  sample-001_S1_L001_R1_001.fastq.gz
+ea8f23434387ef617b1580f7fb52ad38  sample-001_S1_L001_R2_001.fastq.gz
+a2e41fd7d271622f1a5348423cf3025a  sample-002_S2_L001_R1_001.fastq.gz
+24213bdbc37da0ba1f2c9066243596ae  sample-002_S2_L001_R2_001.fastq.gz
+761f0e6b7459df85dfc03a9b895c10d8  sample-003-WGS_S3_L001_R1_001.fastq.gz
+0a6d5df8b84108a3f58a9da5fb6a10d0  sample-003-WGS_S3_L001_R2_001.fastq.gz

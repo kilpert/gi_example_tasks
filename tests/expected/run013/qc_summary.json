@@ -1,0 +1,37 @@
+{
+  "blacklist": [
+    "sample-002",
+    "sample-005"
+  ],
+  "fastqc_version": "0.11.9",
+  "n_samples": 7,
+  "read_pairs": {
+    "sample-001": 55000,
+    "sample-002": 12000,
+    "sample-003": 80000,
+    "sample-004": 50000,
+    "sample-005": 49999,
+    "sample-006-RNA": 65000,
+    "sample-007": 90000
+  },
+  "run": "run013",
+  "run_folder": "20261216_AB01234_0124_C51AB3XYT5",
+  "samples": [
+    "sample-001",
+    "sample-002",
+    "sample-003",
+    "sample-004",
+    "sample-005",
+    "sample-006-RNA",
+    "sample-007"
+  ],
+  "threshold": 50000,
+  "undetermined_pairs": 8040,
+  "whitelist": [
+    "sample-001",
+    "sample-003",
+    "sample-004",
+    "sample-006-RNA",
+    "sample-007"
+  ]
+}
