@@ -9,11 +9,11 @@ One YAML per run in `config/runs/<run>.yaml`, with exactly two keys:
 
 ```yaml
 run: run012                                                      # RunName from the run's SampleSheet.csv
-device_output_dir: ../device_output/20261214_AB01234_0123_C50DE9FGT5   # the run folder
+device_output_dir: ../../device_output/20261214_AB01234_0123_C50DE9FGT5   # the run folder
 ```
 
 - `run` is the run name chosen by the lab. It must equal `RunName` in `[Header]` of the run's `SampleSheet.csv`.
-- `device_output_dir` is the run folder the sequencer created. A relative path is relative to this `fastq_qc/` directory.
+- `device_output_dir` is the run folder the sequencer created. A relative path is relative to this `tasks/fastq_qc/` directory.
 
 Lab-wide settings (e.g. `threshold`) are in `config/config.yaml`. Do not put them into run configs.
 

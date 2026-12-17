@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-## Check that fastq_qc/ is self-contained: copy it alone to a temporary directory, run QC there, verify.
+## Check that tasks/fastq_qc/ is self-contained: copy it alone to a temporary directory, run QC there, verify.
 ##
 ## Usage: standalone.sh <run>
-##   The run folder must already exist (sim_illumina_run/run.sh config/runs/<run>.yaml).
-##   Conda envs of the repo's fastq_qc/ are reused (no rebuild), unless SNAKEMAKE_CONDA_PREFIX is set.
+##   The run folder must already exist (tasks/sim_illumina_run/run.sh config/runs/<run>.yaml).
+##   Conda envs of the repo's tasks/fastq_qc/ are reused (no rebuild), unless SNAKEMAKE_CONDA_PREFIX is set.
 
 set -euo pipefail
 
@@ -24,7 +24,7 @@ fi
 
 copy="$(mktemp -d "${TMPDIR:-/tmp}/fastq_qc_standalone.XXXXXX")/fastq_qc"
 mkdir -p "$copy"
-(cd "$repo/fastq_qc" && tar --exclude=./.snakemake --exclude=./results --exclude='./config/runs/*.yaml' -cf - .) | (cd "$copy" && tar -xf -)
+(cd "$repo/tasks/fastq_qc" && tar --exclude=./.snakemake --exclude=./results --exclude='./config/runs/*.yaml' -cf - .) | (cd "$copy" && tar -xf -)
 printf 'run: %s\ndevice_output_dir: %s\n' "$run" "$run_dir" > "$copy/config/runs/$run.yaml"
 echo "standalone copy: $copy"
 
@@ -32,6 +32,6 @@ if grep -rn '\.\./' "$copy/run.sh" "$copy/workflow" | grep -v '"\.\./envs/' ; th
     echo "WARNING: references outside fastq_qc/ found (see above)"
 fi
 
-export SNAKEMAKE_CONDA_PREFIX="${SNAKEMAKE_CONDA_PREFIX:-$repo/fastq_qc/.snakemake/conda}"
+export SNAKEMAKE_CONDA_PREFIX="${SNAKEMAKE_CONDA_PREFIX:-$repo/tasks/fastq_qc/.snakemake/conda}"
 "$copy/run.sh" "config/runs/$run.yaml"
 "$repo/tests/verify.sh" "$run" --results "$copy/results/$run"

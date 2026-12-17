@@ -5,7 +5,7 @@
 
 ## Where the "sequencer" writes its run folders (relative to this workflow directory, or absolute).
 ## Override per call: run.sh config/runs/run012.yaml --config output_root=/mnt/fake_sequencer
-output_root: ../device_output
+output_root: ../../device_output
 
 ## Read layout
 read_length: 50              # -> Read1Cycles/Read2Cycles and OverrideCycles in SampleSheet.csv

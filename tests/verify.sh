@@ -2,7 +2,7 @@
 ## Compare the QC results of a run (and its run folder) with the shipped reference in tests/expected/<run>/.
 ##
 ## Usage: verify.sh <run> [--results DIR] [--strict] [--update]
-##   --results DIR   QC results of the run (default: fastq_qc/results/<run>)
+##   --results DIR   QC results of the run (default: tasks/fastq_qc/results/<run>)
 ##   --strict        fail if there is no reference for <run> (default: skip with exit 0)
 ##   --update        write the observed values as new reference (review the git diff afterwards!)
 ##
@@ -36,7 +36,7 @@ if [[ -z "$run" ]]; then
     sed -n '2,/^$/p' "$0" | sed 's/^## \{0,1\}//'
     exit 2
 fi
-results="${results:-$repo/fastq_qc/results/$run}"
+results="${results:-$repo/tasks/fastq_qc/results/$run}"
 expected="$repo/tests/expected/$run"
 
 if [[ ! -d "$expected" && $update -eq 0 ]]; then

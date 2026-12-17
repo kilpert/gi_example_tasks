@@ -15,7 +15,7 @@ per-rule conda envs (Python, FastQC) and takes a few minutes.
 ```bash
 git clone https://github.com/kilpert/gi_example_jobs.git
 cd gi_example_jobs
-conda env create -n gi_example_jobs -f fastq_qc/environment.yaml
+conda env create -n gi_example_jobs -f tasks/fastq_qc/environment.yaml
 conda activate gi_example_jobs
 tests/e2e.sh
 ```
@@ -27,19 +27,20 @@ the results with the references in `tests/expected/`. Each run ends with `PASS: 
 
 ```
 gi_example_jobs/
-    device_output/        # the "sequencer share": simulated run folders (gitignored)
-    sim_illumina_run/     # workflow 1: simulate an Illumina sequencing run   (run by you)
-    fastq_qc/             # workflow 2: QC on the fastq files of one run      (run by the automation)
-    tests/                # reference results + verification                  (for you only)
+    device_output/            # the "sequencer share": simulated run folders (gitignored)
+    tasks/
+        sim_illumina_run/     # workflow 1: simulate an Illumina sequencing run   (run by you)
+        fastq_qc/             # workflow 2: QC on the fastq files of one run      (run by the automation)
+    tests/                    # reference results + verification                  (for you only)
 ```
 
-Only `fastq_qc/` and `device_output/` should be visible to the automation. `fastq_qc/` is self-contained
+Only `tasks/fastq_qc/` and `device_output/` should be visible to the automation. `tasks/fastq_qc/` is self-contained
 (no references outside its directory) and knows nothing about `tests/`.
 
 ## Setup
 
 ```bash
-conda env create -n gi_example_jobs -f fastq_qc/environment.yaml    # snakemake 9.10.1
+conda env create -n gi_example_jobs -f tasks/fastq_qc/environment.yaml    # snakemake 9.10.1
 conda activate gi_example_jobs
 ```
 
@@ -47,10 +48,10 @@ Both workflows ship the same pinned `environment.yaml`; `run.sh` fails if the ac
 (`SNAKEMAKE_VERSION_CHECK=0` skips the check). Rule software comes from per-rule conda envs (`--use-conda`);
 `SNAKEMAKE_CONDA_PREFIX=/shared/conda` lets several setups share pre-built envs.
 
-## 1. Simulate a sequencing run (`sim_illumina_run/`)
+## 1. Simulate a sequencing run (`tasks/sim_illumina_run/`)
 
 ```bash
-sim_illumina_run/run.sh config/runs/run012.yaml
+tasks/sim_illumina_run/run.sh config/runs/run012.yaml
 ```
 
 Creates a NovaSeq X style run folder:
@@ -73,7 +74,7 @@ The `seed` makes everything reproducible: the same config gives the same reads a
 Write the run folder somewhere else (e.g. a share watched by the automation):
 
 ```bash
-sim_illumina_run/run.sh config/runs/run012.yaml --config output_root=/mnt/fake_sequencer
+tasks/sim_illumina_run/run.sh config/runs/run012.yaml --config output_root=/mnt/fake_sequencer
 ```
 
 Example runs (shipped with expected QC results, threshold 50000):
@@ -85,27 +86,27 @@ Example runs (shipped with expected QC results, threshold 50000):
 
 run013 also has `sample-004` with exactly 50000 read pairs (on the whitelist: `>=` threshold).
 
-## 2. QC (`fastq_qc/`)
+## 2. QC (`tasks/fastq_qc/`)
 
 Write a run config (this is what the automation does), then run QC:
 
 ```bash
-cat > fastq_qc/config/runs/run012.yaml <<EOF
+cat > tasks/fastq_qc/config/runs/run012.yaml <<EOF
 run: run012
-device_output_dir: ../device_output/20261214_AB01234_0123_C50DE9FGT5
+device_output_dir: ../../device_output/20261214_AB01234_0123_C50DE9FGT5
 EOF
-fastq_qc/run.sh config/runs/run012.yaml
+tasks/fastq_qc/run.sh config/runs/run012.yaml
 ```
 
-Results: `fastq_qc/results/run012/` (`qc_summary.json`, read counts, whitelist/blacklist, FastQC).
-See [fastq_qc/README.md](fastq_qc/README.md).
+Results: `tasks/fastq_qc/results/run012/` (`qc_summary.json`, read counts, whitelist/blacklist, FastQC).
+See [tasks/fastq_qc/README.md](tasks/fastq_qc/README.md).
 
 ## 3. Verify (`tests/`)
 
 ```bash
 tests/e2e.sh                  # run012 + run013: simulate -> QC run config -> QC -> verify
-tests/verify.sh run012        # compare fastq_qc/results/run012 with tests/expected/run012
-tests/standalone.sh run012    # copy fastq_qc/ alone to a temp dir, run QC there, verify
+tests/verify.sh run012        # compare tasks/fastq_qc/results/run012 with tests/expected/run012
+tests/standalone.sh run012    # copy tasks/fastq_qc/ alone to a temp dir, run QC there, verify
 ```
 
 `verify.sh` compares only deterministic outputs: the sample sheet, md5 of the uncompressed FASTQ content,
